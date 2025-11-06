@@ -1,0 +1,41 @@
+<!--?xml version="1.0" encoding="UTF-8"?-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" width="520" height="120" role="img" aria-label="UniFix logo">
+  <!-- Background (transparent) -->
+
+  <!-- Terminal rectangle -->
+  <rect x="12" y="16" rx="12" ry="12" width="160" height="88" fill="#0b1220"></rect>
+
+  <!-- Terminal prompt: >_ -->
+  <text x="36" y="70" font-family="Menlo, Monaco, 'Courier New', monospace" font-size="36" fill="#34D399" font-weight="700" letter-spacing="2">
+    &gt;_
+  </text>
+
+  <!-- Wrench (stylized) -->
+  <g transform="translate(90,20) rotate(18)">
+    <!-- wrench head -->
+    <path d="M0 0 L18 -18 L36 0 L28 8 L34 14 L46 2 L58 14 L52 20 L60 28 L48 40 L36 28 L30 34 L38 44 L20 62 L8 48 L18 38 L8 28 Z" transform="scale(0.6)" fill="#F59E0B"></path>
+    <!-- handle -->
+    <rect x="-6" y="46" width="58" height="10" rx="4" transform="scale(0.6)" fill="#F59E0B"></rect>
+    <!-- inner hole -->
+    <circle cx="14" cy="24" r="4.5" transform="scale(0.6)" fill="#0b1220"></circle>
+  </g>
+
+  <!-- Wordmark: UniFix -->
+  <g transform="translate(190,0)">
+    <text x="0" y="62" font-family="Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" fill="#0b1220">
+      Uni
+    </text>
+    <text x="110" y="62" font-family="Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" fill="#0ea5a4">
+      Fix
+    </text>
+    <!-- subtle underline accent -->
+    <rect x="0" y="72" width="176" height="6" rx="3" fill="#E6EEF0" opacity="0.35"></rect>
+  </g>
+
+  <!-- Optional small tagline (comment/uncomment as needed) -->
+  <!--
+  <text x="190" y="96" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" fill="#6b7280">
+    Unix & Linux issue resolver · automation · reproducible setups
+  </text>
+  -->
+</svg>
